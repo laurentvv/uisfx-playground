@@ -104,6 +104,10 @@ Run the §2 loop (bootstrap → log → sync → re-bootstrap on error). A featu
 ### Pitfalls & lessons (dated format)
 - **[YYYY-MM-DD] context** — rule kept. *(Lessons live HERE, never in the common block: it is overwritten on every sync.)*
 
+### Design system artifact
+
+The DESIGN.md format (google-labs-code/design.md, Apache-2.0; kit adoption decision `docs/design-md-format-2026-12-06.md`, pin `db977b3c`) is the control artifact for the visual identity: the root `DESIGN.md` (created 2026-12-06 from the `:root` tokens in `src/style.css`) drives UI passes, and `npx @google/design.md lint DESIGN.md` is the local design gate (local execution only).
+
 ### References
 - Long context: `PROJECT_MEMORY.md` / `docs/memory_bank/…`
 - Cross-repo ecosystem: *(single shared source — do not duplicate it here)*
